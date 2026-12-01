@@ -1,45 +1,45 @@
 <div align="center">
 
-<img src="./assets/hero.svg" alt="A div trying to center itself" width="100%" />
+<img src="./assets/header.svg" alt="Abdul Wahab — frontend engineer" width="100%" />
 
 </div>
 
 <br/>
 
-> **Abdul Wahab** · Frontend engineer at [Bizwave Consultancy](https://bizwaveconsultancy.com/) · Karachi 🇵🇰
-> I build with **React** and **Next.js**, and I'm still negotiating with CSS.
+I build interfaces for the web with **React** and **Next.js**: CRMs, dashboards, booking platforms and design systems. I care about the unglamorous parts: component boundaries, loading states, accessibility, and what happens when the API is slow.
+
+Based in Karachi. Frontend engineer at [Bizwave Consultancy](https://bizwaveconsultancy.com/).
 
 <br/>
 
-## 🧙 Character Sheet
+## Now
+
+| | |
+|---|---|
+| **Building** | A CRM dashboard for a real-estate developer in Dubai (Next.js, Tailwind) |
+| **Maintaining** | [`caw-icons`](https://github.com/cawcommits/caw-icons), an open SVG icon library you can browse, search and customize |
+| **Shipping** | Marketing and booking sites for travel and car-rental brands |
+| **Studying** | React Server Components patterns, rendering strategies, web performance |
+
+<br/>
+
+## How I work
 
 <div align="center">
-<img src="./assets/character-sheet.svg" alt="RPG character sheet: Frontend Mage" width="100%" />
+<img src="./assets/architecture.svg" alt="Next.js component tree" width="100%" />
 </div>
 
 <br/>
 
-## 🧪 Typical Tuesday in the Console
-
-<div align="center">
-<img src="./assets/console.svg" alt="Console: errors get fixed, build passes" width="100%" />
-</div>
-
-<br/>
-
-## ⚔️ Quest Log
-
-| Quest | Difficulty | Reward | Status |
-|---|---|---|---|
-| [**caw-icons**](https://github.com/cawcommits/caw-icons): an open SVG icon library you can browse, search and copy from | ★★★☆☆ | Fewer people hunting for icons at 2am | 🟢 Public |
-| **Empire CRM 2.0**: sales and property dashboard for a Dubai developer | ★★★★☆ | Agents stop living in spreadsheets | 🔒 Private |
-| **Zone Tourism**: visa and travel services web app | ★★★☆☆ | Faster bookings, happier travelers | 🔒 Private |
-| **Hotwheels Car Rental**: rental and car-sales platform (Next.js + Laravel) | ★★★☆☆ | Cars that rent themselves | 🔒 Private |
-| **Center a `<div>`** | ★★★★★ | Unknown | 🔁 Recurring |
+1. **Server by default.** Reach for `"use client"` only where interactivity needs it, and keep those islands small.
+2. **Types are documentation.** If a component's props are hard to type, its design is usually the problem.
+3. **Measure, then optimize.** Lighthouse and the React Profiler before `useMemo`.
+4. **Accessible from the first commit.** Semantic HTML, keyboard paths and focus states are part of "done".
+5. **Small pull requests.** Easier to review, easier to revert, faster to ship.
 
 <br/>
 
-## 🎒 Loot
+## Stack
 
 <div align="center">
 
@@ -49,42 +49,45 @@
 
 <br/>
 
-<details>
-<summary><b>📜 Patch notes</b></summary>
+| Layer | Tools |
+|---|---|
+| **Framework** | Next.js (App Router, RSC, Server Actions, Route Handlers), React 18+ |
+| **Language** | TypeScript, modern JavaScript |
+| **UI** | Tailwind CSS, shadcn/ui, Framer Motion, CSS Modules |
+| **Data** | REST, TanStack Query, Zustand / Redux Toolkit |
+| **Quality** | ESLint, Prettier, Jest, React Testing Library |
+| **Delivery** | Git, GitHub Actions, Vercel |
 
 <br/>
 
-```diff
-+ v0.1  Created the account. Added a bio that tells the truth.
-+ v0.2  Published caw-icons.
-+ v0.3  Opened and merged the first pull requests on the CRM.
-- Known issue: <div> remains stubbornly uncentered.
-! Planned: more Server Components, fewer useEffects.
-```
+## Selected work
 
-</details>
-
-<details>
-<summary><b>🛠️ Engineering rules I try to live by</b></summary>
+| Project | What it is | Status |
+|---|---|---|
+| [**caw-icons**](https://github.com/cawcommits/caw-icons) | Open developer icon library built with Next.js, TypeScript and Tailwind | Public |
+| **Empire CRM 2.0** | Sales and property management dashboard for Empire Developments | Private |
+| **Zone Tourism** | Visa and travel services web app | Private |
+| **Hotwheels Car Rental** | Rental and car-sales platform, Next.js frontend with a Laravel backend | Private |
 
 <br/>
 
-1. **Server by default.** `"use client"` only where interactivity needs it.
-2. **Types are documentation.** A component that's hard to type is usually badly designed.
-3. **Measure, then optimize.** Profiler before `useMemo`.
-4. **Accessible from the first commit.**
-5. **Small PRs.** Easier to review, easier to revert.
+## Activity
 
-</details>
+<div align="center">
+
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=cawcommits&show_icons=true&theme=transparent&title_color=61dafb&icon_color=a78bfa&text_color=8b949e&hide_border=true&count_private=true" alt="GitHub stats" />
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=cawcommits&layout=compact&theme=transparent&title_color=61dafb&text_color=8b949e&hide_border=true" alt="Top languages" />
+
+</div>
 
 <br/>
 
-## 📮 Summon Me
+## Contact
 
 [Website](https://bizwaveconsultancy.com/) &nbsp;·&nbsp; [Email](mailto:wahab@bizwaveconsultancy.com)
 
 <br/>
 
 <div align="center">
-<sub><code>git commit -m "fix: it was a typo"</code></sub>
+<sub><code>Still trying to center a &lt;div&gt;</code></sub>
 </div>
