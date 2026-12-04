@@ -71,13 +71,8 @@ Based in Karachi. Frontend engineer at [Bizwave Consultancy](https://bizwavecons
 
 <br/>
 
-## Activity
-
 <div align="center">
-
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=cawcommits&show_icons=true&theme=transparent&title_color=61dafb&icon_color=a78bfa&text_color=8b949e&hide_border=true&count_private=true" alt="GitHub stats" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=cawcommits&layout=compact&theme=transparent&title_color=61dafb&text_color=8b949e&hide_border=true" alt="Top languages" />
-
+<img src="./github-metrics.svg" alt="GitHub metrics" width="100%" />
 </div>
 
 <br/>
