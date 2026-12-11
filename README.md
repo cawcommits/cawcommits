@@ -1,6 +1,6 @@
 <div align="center">
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg"><img src="./assets/hero-light.svg" alt="Abdul Wahab, frontend engineer building with Next.js and React" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg"><img src="./assets/hero.svg" alt="Abdul Wahab, frontend engineer building with Next.js and React" width="100%"></picture>
 
 </div>
 
@@ -10,7 +10,7 @@ Based in Karachi. Frontend engineer at [Bizwave Consultancy](https://bizwavecons
 
 ### `app/build`
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/build-dark.svg"><img src="./assets/build-light.svg" alt="next build output listing my projects as routes: Empire CRM, Zone Tourism, Hotwheels (private) and caw-icons (public)" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/build-dark.svg"><img src="./assets/build-dark.svg" alt="next build output listing my projects as routes: Empire CRM, Zone Tourism, Hotwheels (private) and caw-icons (public)" width="100%"></picture>
 
 ### `app/now`
 
@@ -23,7 +23,7 @@ Based in Karachi. Frontend engineer at [Bizwave Consultancy](https://bizwavecons
 
 ### `app/how-i-work`
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/stream-dark.svg"><img src="./assets/stream-light.svg" alt="Streaming demo: the shell renders first, then stats and chart replace their Suspense skeletons" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/stream-dark.svg"><img src="./assets/stream-dark.svg" alt="Streaming demo: the shell renders first, then stats and chart replace their Suspense skeletons" width="100%"></picture>
 
 1. **Server by default.** `"use client"` only where interactivity needs it.
 2. **Types are documentation.** Hard-to-type props usually mean a design problem.
@@ -64,7 +64,7 @@ Based in Karachi. Frontend engineer at [Bizwave Consultancy](https://bizwavecons
 
 <br>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/center-dark.svg"><img src="./assets/center-light.svg" alt="Easter egg: a div that finally gets centered with display grid and place-items center" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/center-dark.svg"><img src="./assets/center-dark.svg" alt="Easter egg: a div that finally gets centered with display grid and place-items center" width="100%"></picture>
 
 <p align="center">
 <a href="https://bizwaveconsultancy.com/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/btn-website-dark.svg"><img src="./assets/btn-website-light.svg" alt="Website" width="180"></picture></a>
