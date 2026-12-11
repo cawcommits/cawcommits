@@ -58,10 +58,6 @@ Based in Karachi. Frontend engineer at [Bizwave Consultancy](https://bizwavecons
 | **Zone Tourism** | Visa and travel services web app | Private |
 | **Hotwheels Car Rental** | Rental and car-sales platform, Next.js frontend with a Laravel backend | Private |
 
-<div align="center">
-<img src="./github-metrics.svg" alt="GitHub metrics" width="100%">
-</div>
-
 <br>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/center-dark.svg"><img src="./assets/center-light.svg" alt="Easter egg: a div that finally gets centered with display grid and place-items center" width="100%"></picture>
